@@ -12,12 +12,11 @@ This repository contains my work for Task 01: Regulatory Authorities Overview & 
 
 ## Contents
 
-- **Regulatory_Authorities_and_CTD_Modules.pdf**: the full report with:
-  1. Comparison table of US FDA, EMA and CDSCO
+- **Om_Barhare_Regulatory_Authorities_CTD.pptx**: presentation with:
+  1. Comparison of US FDA, EMA and CDSCO
   2. Sorting of 12 sample documents into CTD Modules 1 to 5
   3. Sample folder structure for Modules 1 to 5
-  4. Plain-language summary of each CTD module
-- **Om_Barhare_Regulatory_Authorities_CTD.pptx**: presentation version of the report
+  4. Plain-language summary of the CTD modules
 
 ## File naming
 
